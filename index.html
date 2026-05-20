@@ -1,0 +1,639 @@
+<!DOCTYPE html>
+<html lang="mk" data-theme="dark">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Електрогрејачи МИС-Х | Производство на електрични грејачи</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@400;600;700;800&family=Barlow:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+
+</head>
+<body>
+
+<!-- ═══ NAV ═══ -->
+<nav id="main-nav">
+  <a href="#" class="nav-logo">
+    <div class="nav-logo-mark">
+      <svg viewBox="0 0 24 24"><path d="M13 3L4 14h8l-1 7 9-11h-8l1-10z"/></svg>
+    </div>
+    <div class="nav-logo-text">
+      <strong>Електрогрејачи</strong>
+      <span>МИС-Х | Кочани</span>
+    </div>
+  </a>
+  <ul class="nav-links">
+    <li><a href="#hero">Почетна</a></li>
+    <li><a href="#about">За нас</a></li>
+    <li class="has-dropdown">
+      <a href="#products">Производи</a>
+      <div class="dropdown">
+        <a href="#prod-industrial">Грејачи за индустриска и специјална намена</a>
+        <a href="#prod-hospitality">Грејачи за угостителска опрема и пекарство</a>
+        <a href="#prod-household">Грејачи за домаќинство и широка потрошувачка</a>
+      </div>
+    </li>
+    <li><a href="#catalog">Каталог</a></li>
+    <li><a href="#quality">Квалитет</a></li>
+    <li><a href="#contact">Контакт</a></li>
+  </ul>
+
+  <!-- Theme toggle -->
+  <button class="theme-toggle" id="theme-toggle" aria-label="Смени тема">
+    <div class="theme-toggle-knob">
+      <svg id="theme-icon-dark" viewBox="0 0 24 24"><path d="M21 12.79A9 9 0 1111.21 3 7 7 0 0021 12.79z"/></svg>
+    </div>
+    <span class="theme-toggle-sun">☀</span>
+    <span class="theme-toggle-moon">🌙</span>
+  </button>
+
+  <a href="#contact" class="nav-cta">
+    <svg viewBox="0 0 20 20" fill="currentColor" style="width:14px;height:14px"><path d="M2 3a1 1 0 011-1h2.153a1 1 0 01.986.836l.74 4.435a1 1 0 01-.54 1.06l-1.548.773a11.037 11.037 0 006.105 6.105l.774-1.548a1 1 0 011.059-.54l4.435.74a1 1 0 01.836.986V17a1 1 0 01-1 1h-2C7.82 18 2 12.18 2 5V3z"/></svg>
+    Контактирај
+  </a>
+  <button class="hamburger" id="hamburger" aria-label="Мени">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+
+<!-- ═══ MOBILE MENU ═══ -->
+<div class="mobile-menu" id="mobile-menu">
+  <div class="mob-theme-row">
+    <span>Тема:</span>
+    <button class="theme-toggle" id="theme-toggle-mob" aria-label="Смени тема" style="margin:0">
+      <div class="theme-toggle-knob">
+        <svg viewBox="0 0 24 24"><path d="M21 12.79A9 9 0 1111.21 3 7 7 0 0021 12.79z"/></svg>
+      </div>
+      <span class="theme-toggle-sun">☀</span>
+      <span class="theme-toggle-moon">🌙</span>
+    </button>
+  </div>
+  <a href="#hero" class="mob-link">Почетна</a>
+  <a href="#about" class="mob-link">За нас</a>
+  <a href="#products" class="mob-link">Производи</a>
+  <a href="#prod-industrial" class="mob-link mob-sub">↳ Индустриска и специјална намена</a>
+  <a href="#prod-hospitality" class="mob-link mob-sub">↳ Угостителска опрема и пекарство</a>
+  <a href="#prod-household" class="mob-link mob-sub">↳ Домаќинство и широка потрошувачка</a>
+  <a href="#catalog" class="mob-link">Каталог</a>
+  <a href="#quality" class="mob-link">Квалитет</a>
+  <a href="#contact" class="mob-link">Контакт</a>
+</div>
+
+<!-- ═══════════════════════════════════
+     HERO CAROUSEL
+═══════════════════════════════════ -->
+<section id="hero">
+  <!-- animated bg -->
+  <div class="hero-grid-bg"></div>
+  <div class="hero-particles" id="particles"></div>
+  <div class="hero-glow hero-glow-1"></div>
+  <div class="hero-glow hero-glow-2"></div>
+
+  <!-- SLIDE 1 — Единствена фабрика -->
+  <div class="hero-slide active" data-slide="0">
+    <div class="hero-slide-inner">
+      <div>
+        <div class="slide-tag"><div class="slide-tag-dot"></div>Единствена фабрика во Македонија</div>
+        <h1 class="slide-title">
+          Електрични<br><em>Грејачи</em><br>по мерка
+        </h1>
+        <p class="slide-desc">Производство на електрични цевни грејачи со целосен и заокружен процес — за индустрија, угостителство и домаќинство. Квалитет и конкурентност на прво место.</p>
+        <div class="slide-btns">
+          <a href="#products" class="btn-primary">
+            <svg viewBox="0 0 20 20" fill="currentColor" style="width:16px;height:16px"><path d="M9 2a1 1 0 000 2h2a1 1 0 100-2H9zM4 5a2 2 0 012-2 3 3 0 003 3h2a3 3 0 003-3 2 2 0 012 2v11a2 2 0 01-2 2H6a2 2 0 01-2-2V5z"/></svg>
+            Погледнете производи
+          </a>
+          <a href="#contact" class="btn-outline">
+            <svg viewBox="0 0 20 20" fill="currentColor" style="width:16px;height:16px"><path d="M2.003 5.884L10 9.882l7.997-3.998A2 2 0 0016 4H4a2 2 0 00-1.997 1.884z"/><path d="M18 8.118l-8 4-8-4V14a2 2 0 002 2h12a2 2 0 002-2V8.118z"/></svg>
+            Контактирајте нас
+          </a>
+        </div>
+      </div>
+      <div class="slide-visual">
+        <div class="slide-visual-box">
+          <div class="slide-visual-box-num" aria-hidden="true">25</div>
+          <div class="slide-visual-label">Асортиман на производи</div>
+          <div class="slide-icon-row">
+            <div class="slide-icon">
+              <svg viewBox="0 0 24 24"><path d="M3.5 18a.5.5 0 01-.5-.5v-1a.5.5 0 01.5-.5h17a.5.5 0 01.5.5v1a.5.5 0 01-.5.5h-17zM4 13h16v2H4zM7 8h10l1 4H6z"/><path d="M12 2L9.5 6h5L12 2z"/></svg>
+              <span>Индустриски</span>
+            </div>
+            <div class="slide-icon">
+              <svg viewBox="0 0 24 24"><path d="M18.5 3H6C4.9 3 4 3.9 4 5v1h16V5c0-1.1-.9-2-1.5-2zM4 7v12c0 1.1.9 2 2 2h12c1.1 0 2-.9 2-2V7H4zm7 9H8v-2h3v2zm0-4H8v-2h3v2zm5 4h-3v-2h3v2zm0-4h-3v-2h3v2z"/></svg>
+              <span>Угостителски</span>
+            </div>
+            <div class="slide-icon">
+              <svg viewBox="0 0 24 24"><path d="M10 20v-6h4v6h5v-8h3L12 3 2 12h3v8z"/></svg>
+              <span>Домаќинство</span>
+            </div>
+          </div>
+          <div class="slide-stat-bar">
+            <div class="slide-stat-dot"></div>
+            <div class="slide-stat-text">Опрема: <strong>КАНТАЛ Шведска</strong> — светски лидер</div>
+          </div>
+          <div class="slide-badge">
+            <div class="slide-badge-num">25<span style="font-size:18px">+</span></div>
+            <div class="slide-badge-lbl">Години искуство</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- SLIDE 2 — Индустриска намена -->
+  <div class="hero-slide" data-slide="1">
+    <div class="hero-slide-inner">
+      <div>
+        <div class="slide-tag"><div class="slide-tag-dot"></div>Индустриска и специјална намена</div>
+        <h1 class="slide-title">
+          Грејачи за<br><em>Индустрија</em><br><span class="outline-text">и</span> специјали
+        </h1>
+        <p class="slide-desc">Работат во воздух, вода, масла, киселини и разни флуиди. Прецизно изработени за барателни индустриски услови — галвански, воздушни и специјални грејачи.</p>
+        <div class="slide-btns">
+          <a href="#prod-industrial" class="btn-primary">
+            <svg viewBox="0 0 20 20" fill="currentColor" style="width:16px;height:16px"><path d="M9 2a1 1 0 000 2h2a1 1 0 100-2H9zM4 5a2 2 0 012-2 3 3 0 003 3h2a3 3 0 003-3 2 2 0 012 2v11a2 2 0 01-2 2H6a2 2 0 01-2-2V5z"/></svg>
+            Погледни производи
+          </a>
+          <a href="#contact" class="btn-outline">Барај понуда</a>
+        </div>
+      </div>
+      <div class="slide-visual">
+        <div class="slide-visual-box">
+          <div class="slide-visual-box-num" aria-hidden="true">01</div>
+          <div class="slide-visual-label">Индустриски грејачи</div>
+          <div class="slide-icon-row">
+            <div class="slide-icon">
+              <svg viewBox="0 0 24 24"><path d="M7 2v11h3v9l7-12h-4l4-8z"/></svg>
+              <span>Галвански</span>
+            </div>
+            <div class="slide-icon">
+              <svg viewBox="0 0 24 24"><path d="M3.5 18a.5.5 0 01-.5-.5v-1a.5.5 0 01.5-.5h17a.5.5 0 01.5.5v1a.5.5 0 01-.5.5h-17zM4 13h16v2H4zM7 8h10l1 4H6z"/><path d="M12 2L9.5 6h5L12 2z"/></svg>
+              <span>Воздушни</span>
+            </div>
+            <div class="slide-icon">
+              <svg viewBox="0 0 24 24"><path d="M19 3H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zM9 17H7v-7h2v7zm4 0h-2V7h2v10zm4 0h-2v-4h2v4z"/></svg>
+              <span>Специјални</span>
+            </div>
+          </div>
+          <div class="slide-stat-bar">
+            <div class="slide-stat-dot"></div>
+            <div class="slide-stat-text">Медиуми: <strong>вода, масло, киселина, флуид</strong></div>
+          </div>
+          <div class="slide-badge">
+            <div class="slide-badge-num">Ф8.5</div>
+            <div class="slide-badge-lbl">мм макс пречник</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- SLIDE 3 — Угостителство -->
+  <div class="hero-slide" data-slide="2">
+    <div class="hero-slide-inner">
+      <div>
+        <div class="slide-tag"><div class="slide-tag-dot"></div>Угостителство и пекарство</div>
+        <h1 class="slide-title">
+          Грејачи за<br><em>Ресторани</em><br>и пекари
+        </h1>
+        <p class="slide-desc">Фритезни грејачи, грејачи за рерни, пекарски и угостителски решенија. Дизајнирани за трајна, постојана работа во барателни услови.</p>
+        <div class="slide-btns">
+          <a href="#prod-hospitality" class="btn-primary">
+            <svg viewBox="0 0 20 20" fill="currentColor" style="width:16px;height:16px"><path d="M9 2a1 1 0 000 2h2a1 1 0 100-2H9zM4 5a2 2 0 012-2 3 3 0 003 3h2a3 3 0 003-3 2 2 0 012 2v11a2 2 0 01-2 2H6a2 2 0 01-2-2V5z"/></svg>
+            Погледни производи
+          </a>
+          <a href="#contact" class="btn-outline">Барај понуда</a>
+        </div>
+      </div>
+      <div class="slide-visual">
+        <div class="slide-visual-box">
+          <div class="slide-visual-box-num" aria-hidden="true">02</div>
+          <div class="slide-visual-label">Угостителски грејачи</div>
+          <div class="slide-icon-row">
+            <div class="slide-icon">
+              <svg viewBox="0 0 24 24"><path d="M18.5 3H6C4.9 3 4 3.9 4 5v1h16V5c0-1.1-.9-2-1.5-2zM4 7v12c0 1.1.9 2 2 2h12c1.1 0 2-.9 2-2V7H4zm7 9H8v-2h3v2zm0-4H8v-2h3v2zm5 4h-3v-2h3v2zm0-4h-3v-2h3v2z"/></svg>
+              <span>Фритезни</span>
+            </div>
+            <div class="slide-icon">
+              <svg viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 14.5v-9l6 4.5-6 4.5z"/></svg>
+              <span>Рерни</span>
+            </div>
+            <div class="slide-icon">
+              <svg viewBox="0 0 24 24"><path d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/></svg>
+              <span>Пекарство</span>
+            </div>
+          </div>
+          <div class="slide-stat-bar">
+            <div class="slide-stat-dot"></div>
+            <div class="slide-stat-text">За: <strong>хотели, ресторани, пекари</strong></div>
+          </div>
+          <div class="slide-badge">
+            <div class="slide-badge-num">220к</div>
+            <div class="slide-badge-lbl">парчиња/год</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- SLIDE 4 — Домаќинство -->
+  <div class="hero-slide" data-slide="3">
+    <div class="hero-slide-inner">
+      <div>
+        <div class="slide-tag"><div class="slide-tag-dot"></div>Домаќинство и широка потрошувачка</div>
+        <h1 class="slide-title">
+          Грејачи за<br><em>Домот</em><br>и животот
+        </h1>
+        <p class="slide-desc">Бојлерски, сушарски и машински грејачи за секојдневна употреба. Сигурни, енергетски ефикасни, достапни во стандардни и специфични типови.</p>
+        <div class="slide-btns">
+          <a href="#prod-household" class="btn-primary">
+            <svg viewBox="0 0 20 20" fill="currentColor" style="width:16px;height:16px"><path d="M9 2a1 1 0 000 2h2a1 1 0 100-2H9zM4 5a2 2 0 012-2 3 3 0 003 3h2a3 3 0 003-3 2 2 0 012 2v11a2 2 0 01-2 2H6a2 2 0 01-2-2V5z"/></svg>
+            Погледни производи
+          </a>
+          <a href="#contact" class="btn-outline">Барај понуда</a>
+        </div>
+      </div>
+      <div class="slide-visual">
+        <div class="slide-visual-box">
+          <div class="slide-visual-box-num" aria-hidden="true">03</div>
+          <div class="slide-visual-label">Домашни грејачи</div>
+          <div class="slide-icon-row">
+            <div class="slide-icon">
+              <svg viewBox="0 0 24 24"><path d="M10 20v-6h4v6h5v-8h3L12 3 2 12h3v8z"/></svg>
+              <span>Бојлерски</span>
+            </div>
+            <div class="slide-icon">
+              <svg viewBox="0 0 24 24"><path d="M19 3H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zM9 17H7v-7h2v7zm4 0h-2V7h2v10zm4 0h-2v-4h2v4z"/></svg>
+              <span>Сушари</span>
+            </div>
+            <div class="slide-icon">
+              <svg viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm0 16c-3.31 0-6-2.69-6-6s2.69-6 6-6 6 2.69 6 6-2.69 6-6 6z"/><path d="M12 8v4l3 3 1.5-1.5-2.5-2.5V8z"/></svg>
+              <span>Перачки</span>
+            </div>
+          </div>
+          <div class="slide-stat-bar">
+            <div class="slide-stat-dot"></div>
+            <div class="slide-stat-text">Должина: <strong>100мм до 5000мм</strong></div>
+          </div>
+          <div class="slide-badge">
+            <div class="slide-badge-num">Ф6.5</div>
+            <div class="slide-badge-lbl">мм пречник</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- stats bar -->
+  <div class="hero-stats-bar">
+    <div class="hero-stat">
+      <div class="hero-stat-num">25<span>+</span></div>
+      <div class="hero-stat-lbl">Години искуство</div>
+    </div>
+    <div class="hero-stat">
+      <div class="hero-stat-num">220<span>к+</span></div>
+      <div class="hero-stat-lbl">Парчиња годишно</div>
+    </div>
+    <div class="hero-stat">
+      <div class="hero-stat-num">3</div>
+      <div class="hero-stat-lbl">Категории производи</div>
+    </div>
+    <div class="hero-stat">
+      <div class="hero-stat-num">1</div>
+      <div class="hero-stat-lbl">Фабрика во МК</div>
+    </div>
+  </div>
+
+  <!-- carousel controls -->
+  <div class="carousel-controls">
+    <button class="carousel-btn" id="carousel-prev" aria-label="Претходно">‹</button>
+    <div class="carousel-dots" id="carousel-dots">
+      <button class="carousel-dot active" data-idx="0" aria-label="Слајд 1"></button>
+      <button class="carousel-dot" data-idx="1" aria-label="Слајд 2"></button>
+      <button class="carousel-dot" data-idx="2" aria-label="Слајд 3"></button>
+      <button class="carousel-dot" data-idx="3" aria-label="Слајд 4"></button>
+    </div>
+    <button class="carousel-btn" id="carousel-next" aria-label="Следно">›</button>
+  </div>
+
+  <!-- progress bar -->
+  <div class="carousel-progress" id="carousel-progress"></div>
+</section>
+
+<!-- ═══ PRODUCTS ═══ -->
+<section id="products">
+  <div class="container">
+    <div class="products-header">
+      <div>
+        <div class="section-label">Производи</div>
+        <h2 class="section-title">Три категории,<br>илјадници форми</h2>
+      </div>
+      <p class="section-desc" style="max-width:340px">Изработуваме грејачи по мерка. Доволно е да доставите цртеж, примерок или идеја.</p>
+    </div>
+    <div class="products-grid">
+      <div class="product-card fade-up" id="prod-industrial">
+        <div class="product-card-img">
+          <svg viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg"><path d="M8 44h48v4H8zm4-8l4-24h32l4 24H12zm8-4h24l-2-12H22L20 32zm4-8h16v4H24z"/></svg>
+          <div class="product-card-img-bar"></div>
+        </div>
+        <div class="product-card-body">
+          <div class="product-card-num">01 / Индустриски</div>
+          <h3 class="product-card-title">Грејачи за индустриска и специјална намена</h3>
+          <p class="product-card-desc">Грејачи за работа во различни медиуми — воздух, вода, масла, киселини и флуиди. Прецизно изработени за специфичните услови на индустриска средина.</p>
+          <div class="product-card-examples">
+            <span class="product-tag">Воздушни грејачи</span>
+            <span class="product-tag">Галвански грејачи</span>
+            <span class="product-tag">Грејачи за масла</span>
+            <span class="product-tag">Флуидни грејачи</span>
+          </div>
+          <a href="#contact" class="product-link">Барај понуда <svg viewBox="0 0 24 24"><path d="M12 4l-1.41 1.41L16.17 11H4v2h12.17l-5.58 5.59L12 20l8-8z"/></svg></a>
+        </div>
+      </div>
+      <div class="product-card fade-up" id="prod-hospitality">
+        <div class="product-card-img">
+          <svg viewBox="0 0 64 64"><path d="M12 8h40v4l-4 28H16L12 12V8zm8 8v20h24V16H20zm4 4h16v12H24z"/><path d="M8 44h48v4H8z"/></svg>
+          <div class="product-card-img-bar"></div>
+        </div>
+        <div class="product-card-body">
+          <div class="product-card-num">02 / Угостителство</div>
+          <h3 class="product-card-title">Грејачи за угостителска опрема и пекарство</h3>
+          <p class="product-card-desc">Специјализирани решенија за ресторани, хотели, пекари и угостителски објекти. Дизајнирани за трајност и постојана работа во барателни услови.</p>
+          <div class="product-card-examples">
+            <span class="product-tag">Фритезни грејачи</span>
+            <span class="product-tag">Грејачи за рерни</span>
+            <span class="product-tag">Пекарски грејачи</span>
+            <span class="product-tag">Грејачи за топла вода</span>
+          </div>
+          <a href="#contact" class="product-link">Барај понуда <svg viewBox="0 0 24 24"><path d="M12 4l-1.41 1.41L16.17 11H4v2h12.17l-5.58 5.59L12 20l8-8z"/></svg></a>
+        </div>
+      </div>
+      <div class="product-card fade-up" id="prod-household">
+        <div class="product-card-img">
+          <svg viewBox="0 0 64 64"><path d="M32 4L8 22h6v30h36V22h6L32 4zm-6 42v-16h12v16H26z"/></svg>
+          <div class="product-card-img-bar"></div>
+        </div>
+        <div class="product-card-body">
+          <div class="product-card-num">03 / Домаќинство</div>
+          <h3 class="product-card-title">Грејачи за домаќинство и широка потрошувачка</h3>
+          <p class="product-card-desc">Сигурни и енергетски ефикасни грејачи за секојдневна употреба дома. Широк асортиман на стандардни и специфични типови за различни апарати.</p>
+          <div class="product-card-examples">
+            <span class="product-tag">Бојлерски грејачи</span>
+            <span class="product-tag">Грејачи за вентилатори</span>
+            <span class="product-tag">Перачки машини</span>
+            <span class="product-tag">Сушари</span>
+          </div>
+          <a href="#contact" class="product-link">Барај понуда <svg viewBox="0 0 24 24"><path d="M12 4l-1.41 1.41L16.17 11H4v2h12.17l-5.58 5.59L12 20l8-8z"/></svg></a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ ABOUT ═══ -->
+<section id="about">
+  <div class="container">
+    <div class="about-inner">
+      <div class="about-visual">
+        <div class="about-big-num" aria-hidden="true">25<span>Години искуство</span></div>
+        <div class="about-highlight-box">
+          <p><strong>Виктор Гицов — Електрогрејачи МИС-Х</strong><br>Единствена фабрика во Македонија со целосен и заокружен процес на производство на електрични грејачи.</p>
+        </div>
+        <div class="spec-grid">
+          <div class="spec-card"><div class="spec-card-val">220к+</div><div class="spec-card-key">Парчиња годишно</div></div>
+          <div class="spec-card"><div class="spec-card-val">Ф6.5</div><div class="spec-card-key">до Ф8.5мм</div></div>
+          <div class="spec-card"><div class="spec-card-val">100</div><div class="spec-card-key">до 5000мм должина</div></div>
+          <div class="spec-card"><div class="spec-card-val">КАНТАЛ</div><div class="spec-card-key">Шведска опрема</div></div>
+        </div>
+      </div>
+      <div class="about-text">
+        <div class="section-label">За нас</div>
+        <h2 class="section-title">Произведуваме<br>со страст</h2>
+        <p>Сме компанија за производство на <strong>Електрични Цевни Грејачи</strong>, со повеќегодишна традиција — основани во Пробиштип, а од 2017 година производниот погон е преместен на нова локација во <strong>Кочани, Р. Македонија</strong>.</p>
+        <p>Сме единствената фабрика во Македонија од ваков тип, со целосен и заокружен процес на производство. Располагаме со опрема на светски познатиот Шведски производител <strong>КАНТАЛ</strong>.</p>
+        <ul class="about-checklist">
+          <li><svg class="check-icon" viewBox="0 0 24 24"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg>Произведуваме цевни, патронски, појасни, керамички и галвански грејачи</li>
+          <li><svg class="check-icon" viewBox="0 0 24 24"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg>Иноксни цевки со два стандардни пречника: Ф6.5мм и Ф8.5мм</li>
+          <li><svg class="check-icon" viewBox="0 0 24 24"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg>Должина во развиена форма: 100мм до 5000мм</li>
+          <li><svg class="check-icon" viewBox="0 0 24 24"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg>Илјадници форми и типови — стандардни и специфични</li>
+          <li><svg class="check-icon" viewBox="0 0 24 24"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg>Флексибилно производство — по цртеж, мустра или идеја</li>
+        </ul>
+        <a href="#contact" class="btn-primary">
+          <svg viewBox="0 0 20 20" fill="currentColor" style="width:16px;height:16px"><path d="M2 3a1 1 0 011-1h2.153a1 1 0 01.986.836l.74 4.435a1 1 0 01-.54 1.06l-1.548.773a11.037 11.037 0 006.105 6.105l.774-1.548a1 1 0 011.059-.54l4.435.74a1 1 0 01.836.986V17a1 1 0 01-1 1h-2C7.82 18 2 12.18 2 5V3z"/></svg>
+          Контактирајте нас
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ QUALITY ═══ -->
+<section id="quality">
+  <div class="container">
+    <div class="quality-inner">
+      <div>
+        <div class="section-label">Квалитет</div>
+        <h2 class="section-title">Нашиот<br>стандард</h2>
+        <p class="section-desc">Во нашето производство посветуваме големо внимание на изборот на висококвалитетни репроматеријали и следење на најсовремената технологија.</p>
+        <div class="quality-list">
+          <div class="quality-item fade-up">
+            <div class="quality-item-num">01</div>
+            <div><div class="quality-item-title">Висококвалитетни репроматеријали</div><p class="quality-item-desc">Внимателен избор на суровини — работиме исклучиво со материјали кои гарантираат трајност, безбедност и стабилни перформанси.</p></div>
+          </div>
+          <div class="quality-item fade-up">
+            <div class="quality-item-num">02</div>
+            <div><div class="quality-item-title">Најсовремена технологија</div><p class="quality-item-desc">Следиме ги актуелните светски трендови. Опремата е на шведскиот бренд КАНТАЛ — светски лидер во грејни елементи.</p></div>
+          </div>
+          <div class="quality-item fade-up">
+            <div class="quality-item-num">03</div>
+            <div><div class="quality-item-title">Искусен стручен кадар</div><p class="quality-item-desc">Нашиот тим со над 25 години искуство гарантира дека секој производ ги задоволува највисоките стандарди на квалитет.</p></div>
+          </div>
+          <div class="quality-item fade-up">
+            <div class="quality-item-num">04</div>
+            <div><div class="quality-item-title">Производство по мерка</div><p class="quality-item-desc">Флексибилни сме кон сите стандардни и специфични барања. Доставете цртеж, примерок или идеја — ние изработуваме оптималното решение.</p></div>
+          </div>
+        </div>
+      </div>
+      <div class="quality-side">
+        <div class="quality-certs">
+          <h3>Сертификати и стандарди</h3>
+          <div class="cert-item"><div class="cert-icon"><svg viewBox="0 0 24 24"><path d="M12 1L3 5v6c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V5l-9-4zm-2 16l-4-4 1.41-1.41L10 14.17l6.59-6.59L18 9l-8 8z"/></svg></div><div><div class="cert-name">CE Сертификат</div><div class="cert-desc">Усогласеност со европски стандарди</div></div></div>
+          <div class="cert-item"><div class="cert-icon"><svg viewBox="0 0 24 24"><path d="M19 3H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zm-5 14H7v-2h7v2zm3-4H7v-2h10v2zm0-4H7V7h10v2z"/></svg></div><div><div class="cert-name">Галерија на производи</div><div class="cert-desc">Документирани примероци</div></div></div>
+          <div class="cert-item"><div class="cert-icon"><svg viewBox="0 0 24 24"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg></div><div><div class="cert-name">Контрола на квалитет</div><div class="cert-desc">Секој производ минува тестирање</div></div></div>
+        </div>
+        <div class="motto-box">
+          <p>Нашето мото — двигател на развојот</p>
+          <strong>Квалитет &amp; Конкурентност</strong>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ CATALOG ═══ -->
+<section id="catalog">
+  <div class="container">
+    <div class="catalog-header">
+      <div><div class="section-label">Каталог</div><h2 class="section-title">Видови<br>грејачи</h2></div>
+      <p class="section-desc" style="max-width:340px">Произведуваме широк спектар на грејачи прилагодени за различни средини на работа.</p>
+    </div>
+    <div class="catalog-grid">
+      <div class="catalog-item"><div class="ci-num">01</div><div class="ci-name">Цевни грејачи</div><div class="ci-diameter">Пречник: <span>Ф6.5 / Ф8.5мм</span></div></div>
+      <div class="catalog-item"><div class="ci-num">02</div><div class="ci-name">Патронски грејачи</div><div class="ci-diameter">За прецизно загревање</div></div>
+      <div class="catalog-item"><div class="ci-num">03</div><div class="ci-name">Појасни грејачи</div><div class="ci-diameter">За обвиткување на цевки</div></div>
+      <div class="catalog-item"><div class="ci-num">04</div><div class="ci-name">Керамички грејачи</div><div class="ci-diameter">Висока температурна стабилност</div></div>
+      <div class="catalog-item"><div class="ci-num">05</div><div class="ci-name">Галвански грејачи</div><div class="ci-diameter">За галванска индустрија</div></div>
+      <div class="catalog-item"><div class="ci-num">06</div><div class="ci-name">Фритезни грејачи</div><div class="ci-diameter">За угостителска опрема</div></div>
+      <div class="catalog-item"><div class="ci-num">07</div><div class="ci-name">Грејачи за рерни</div><div class="ci-diameter">Пекарство и ресторани</div></div>
+      <div class="catalog-item"><div class="ci-num">08</div><div class="ci-name">Бојлерски грејачи</div><div class="ci-diameter">За топла вода — домаќинство</div></div>
+    </div>
+    <div class="catalog-note">
+      <div class="catalog-note-icon"><svg viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15h-2v-6h2v6zm0-8h-2V7h2v2z"/></svg></div>
+      <p><strong>Производство по нарачка:</strong> Доколку имате специфично барање кое не е во листата, тоа не е проблем. Нашиот производствен погон е флексибилен и работи по цртеж, примерок (мустра) или ваша замисла.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ TESTIMONIALS ═══ -->
+<section id="testimonials">
+  <div class="container">
+    <div class="section-label">Референции</div>
+    <h2 class="section-title">Задоволни<br>корисници</h2>
+    <div class="testimonials-grid">
+      <div class="testimonial-card fade-up">
+        <p class="testimonial-text">Ги користевме услугите на компанијата Електро Грејачи, при што можевме да забележиме дека нивните производи се со врвен квалитет. Имаат и тим кој е за пофалба! Ви благодариме на одличната соработка.</p>
+        <div class="testimonial-author">
+          <div class="testimonial-avatar">ЕГ</div>
+          <div><div class="testimonial-name">Елком Груп</div><div class="testimonial-company">Деловен партнер</div></div>
+        </div>
+      </div>
+      <div class="testimonial-card fade-up">
+        <p class="testimonial-text">Задоволни клиенти, корисници и препораки. Квалитетот на производите и брзината на испорака се на највисоко ниво. Препорачуваме соработка со Електрогрејачи МИС-Х.</p>
+        <div class="testimonial-author">
+          <div class="testimonial-avatar">BC</div>
+          <div><div class="testimonial-name">BC | Business Club Macedonia</div><div class="testimonial-company">Деловна асоцијација</div></div>
+        </div>
+      </div>
+    </div>
+    <div style="margin-top:48px;padding:40px;background:var(--surface);border:1px solid var(--border);border-radius:10px;display:flex;gap:40px;align-items:center;flex-wrap:wrap;transition:var(--trans)">
+      <div style="flex:1;min-width:200px">
+        <div class="section-label" style="margin-bottom:12px">Станете дилер</div>
+        <h3 style="font-family:'Barlow Condensed',sans-serif;font-size:28px;font-weight:800;text-transform:uppercase;color:var(--white);line-height:1;margin-bottom:12px;transition:color 0.4s">Сакате да соработуваме?</h3>
+        <p style="font-size:15px;color:var(--text2);font-weight:300">Обезбедување на можности за развој на бизнисот — станете дилер и соработувајте со нас.</p>
+      </div>
+      <a href="#contact" class="btn-primary">
+        <svg viewBox="0 0 20 20" fill="currentColor" style="width:16px;height:16px"><path d="M13 6a3 3 0 11-6 0 3 3 0 016 0zM18 8a2 2 0 11-4 0 2 2 0 014 0zM14 15a4 4 0 00-8 0v3h8v-3z"/></svg>
+        Контактирај веднаш
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ CTA STRIP ═══ -->
+<section id="cta-strip">
+  <div class="cta-strip-inner">
+    <div>
+      <div class="cta-strip-title">Имате специфично<br>барање?</div>
+      <p class="cta-strip-sub">Доставете цртеж, мустра или идеја — изработуваме по мерка.</p>
+    </div>
+    <div style="display:flex;gap:16px;flex-wrap:wrap">
+      <a href="tel:+38933270141" class="btn-white">
+        <svg viewBox="0 0 20 20" fill="currentColor" style="width:16px;height:16px"><path d="M2 3a1 1 0 011-1h2.153a1 1 0 01.986.836l.74 4.435a1 1 0 01-.54 1.06l-1.548.773a11.037 11.037 0 006.105 6.105l.774-1.548a1 1 0 011.059-.54l4.435.74a1 1 0 01.836.986V17a1 1 0 01-1 1h-2C7.82 18 2 12.18 2 5V3z"/></svg>
+        +389 33 270 141
+      </a>
+      <a href="mailto:grejaci@yahoo.com" class="btn-white" style="background:rgba(255,255,255,0.15);color:#fff;border:2px solid rgba(255,255,255,0.4)">
+        <svg viewBox="0 0 20 20" fill="currentColor" style="width:16px;height:16px"><path d="M2.003 5.884L10 9.882l7.997-3.998A2 2 0 0016 4H4a2 2 0 00-1.997 1.884z"/><path d="M18 8.118l-8 4-8-4V14a2 2 0 002 2h12a2 2 0 002-2V8.118z"/></svg>
+        grejaci@yahoo.com
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ CONTACT ═══ -->
+<section id="contact">
+  <div class="container">
+    <div class="section-label">Контакт</div>
+    <h2 class="section-title" style="margin-bottom:48px">Стапете во контакт</h2>
+    <div class="contact-inner">
+      <div>
+        <div class="contact-info-title">Електрогрејачи<br>МИС-Х</div>
+        <div class="contact-detail">
+          <div class="contact-detail-icon"><svg viewBox="0 0 24 24"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg></div>
+          <div><div class="contact-detail-label">Адреса</div><div class="contact-detail-val">Ул. Крижевска бр.34,<br>2300, Кочани, Р. Македонија</div></div>
+        </div>
+        <div class="contact-detail">
+          <div class="contact-detail-icon"><svg viewBox="0 0 24 24"><path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg></div>
+          <div><div class="contact-detail-label">Телефон / Факс</div><div class="contact-detail-val"><a href="tel:+38933270141">+389 (0) 33 270 141</a><a href="tel:+38970920756">+389 (0) 70 920 756</a></div></div>
+        </div>
+        <div class="contact-detail">
+          <div class="contact-detail-icon"><svg viewBox="0 0 24 24"><path d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/></svg></div>
+          <div><div class="contact-detail-label">Е-пошта</div><div class="contact-detail-val"><a href="mailto:grejaci@yahoo.com">grejaci@yahoo.com</a></div></div>
+        </div>
+        <div class="contact-detail">
+          <div class="contact-detail-icon"><svg viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-1 14H9V8h2v8zm4 0h-2V8h2v8z"/></svg></div>
+          <div><div class="contact-detail-label">Работно време</div><div class="contact-detail-val" style="font-size:14px;color:var(--text2)">Понеделник – Петок<br>08:00 – 16:00</div></div>
+        </div>
+        <div style="height:180px;background:var(--surface);border:1px solid var(--border);border-radius:var(--radius-lg);overflow:hidden;transition:var(--trans)">
+          <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2980.5!2d22.4191!3d41.9197!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2z!5e0!3m2!1sen!2smk!4v1" width="100%" height="180" style="border:0;filter:var(--invert-map)" allowfullscreen loading="lazy" title="Локација"></iframe>
+        </div>
+      </div>
+      <div class="contact-form">
+        <div class="form-title">Испратете порака</div>
+        <div class="form-row">
+          <div class="form-group"><label for="fname">Име</label><input type="text" id="fname" placeholder="Вашето име" autocomplete="given-name" required></div>
+          <div class="form-group"><label for="fcompany">Компанија</label><input type="text" id="fcompany" placeholder="Компанија (опционално)"></div>
+        </div>
+        <div class="form-row">
+          <div class="form-group"><label for="femail">Е-пошта</label><input type="email" id="femail" placeholder="vase@email.com" autocomplete="email" required></div>
+          <div class="form-group"><label for="fphone">Телефон</label><input type="tel" id="fphone" placeholder="+389 XX XXX XXX"></div>
+        </div>
+        <div class="form-group">
+          <label for="ftype">Тип на производ</label>
+          <select id="ftype">
+            <option value="">— Изберете категорија —</option>
+            <option>Грејачи за индустриска и специјална намена</option>
+            <option>Грејачи за угостителска опрема и пекарство</option>
+            <option>Грејачи за домаќинство и широка потрошувачка</option>
+            <option>Не сум сигурен / Потребна консултација</option>
+          </select>
+        </div>
+        <div class="form-group"><label for="fmsg">Порака</label><textarea id="fmsg" placeholder="Опишете го вашето барање — можете да приложите цртеж или мустра по е-пошта..."></textarea></div>
+        <button type="button" class="btn-primary" style="width:100%;justify-content:center" id="send-btn" onclick="handleSubmit()">
+          <svg viewBox="0 0 20 20" fill="currentColor" style="width:16px;height:16px"><path d="M10.894 2.553a1 1 0 00-1.788 0l-7 14a1 1 0 001.169 1.409l5-1.429A1 1 0 009 15.571V11a1 1 0 112 0v4.571a1 1 0 00.725.962l5 1.428a1 1 0 001.17-1.408l-7-14z"/></svg>
+          Испрати порака
+        </button>
+        <div class="form-success" id="form-success">✓ Вашата порака е испратена! Ќе ве контактираме наскоро.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ FOOTER ═══ -->
+<footer>
+  <div class="footer-inner">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <a href="#" class="nav-logo">
+          <div class="nav-logo-mark"><svg viewBox="0 0 24 24"><path d="M13 3L4 14h8l-1 7 9-11h-8l1-10z"/></svg></div>
+          <div class="nav-logo-text"><strong>Електрогрејачи</strong><span>МИС-Х | Кочани</span></div>
+        </a>
+        <p>Единствена фабрика за електрични цевни грејачи во Македонија. Квалитет и конкурентност — 25+ години искуство.</p>
+      </div>
+      <div class="footer-col"><h4>Навигација</h4><ul><li><a href="#hero">Почетна</a></li><li><a href="#about">За нас</a></li><li><a href="#catalog">Каталог</a></li><li><a href="#quality">Квалитет</a></li><li><a href="#contact">Контакт</a></li></ul></div>
+      <div class="footer-col"><h4>Производи</h4><ul><li><a href="#prod-industrial">Индустриски грејачи</a></li><li><a href="#prod-hospitality">Угостителски грејачи</a></li><li><a href="#prod-household">Грејачи за домаќинство</a></li></ul></div>
+      <div class="footer-col"><h4>Контакт</h4><ul><li><a href="tel:+38933270141">+389 33 270 141</a></li><li><a href="tel:+38970920756">+389 70 920 756</a></li><li><a href="mailto:grejaci@yahoo.com">grejaci@yahoo.com</a></li><li style="color:var(--text3);font-size:13px">Ул. Крижевска 34,<br>2300 Кочани, MK</li></ul></div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2025 Електрогрејачи МИС-Х. Сите права задржани.</p>
+      <p>Ул. Крижевска бр.34, 2300 Кочани, Р. Македонија</p>
+    </div>
+  </div>
+</footer>
+
+<button id="scroll-top" aria-label="Оди нагоре" onclick="window.scrollTo({top:0,behavior:'smooth'})">
+  <svg viewBox="0 0 24 24"><path d="M7.41 15.41L12 10.83l4.59 4.58L18 14l-6-6-6 6z"/></svg>
+</button>
+
+<script src="main.js"></script>
+</body>
+</html>
